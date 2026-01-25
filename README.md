@@ -16,7 +16,7 @@
 - Web Game Projects  
 
 ## 📫 How to reach me
-- Instagram: [https://www.instagram.com/__surya.__.__?igsh=MTlqamI1ZjJyMW5iaA==](https://www.instagram.com/__surya.__.__?igsh=MTlqamI1ZjJyMW5iaA==)  
+- Instagram: https://www.instagram.com/__surya.__.__?igsh=MTlqamI1ZjJyMW5iaA=
 - Portfolio: [https://github.com/Surya-Cyber-769/](https://github.com/Surya-Cyber-769/)  
 
 ## ⚡ Fun fact
